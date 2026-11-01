@@ -9,7 +9,7 @@ The package is in a subdirectory, so a git-tag install does not work — npm loo
 for `package.json` at the repo root and fails. Use the tarball from the release:
 
 ```bash
-npm i https://github.com/matdemers1/d3-design-system/releases/download/v0.1.0/d3cloud-ui-0.1.0.tgz
+npm i https://github.com/D3Cloud-io/d3-design-system/releases/download/v0.1.0/d3cloud-ui-0.1.0.tgz
 ```
 
 For active development against both at once, a `file:` link is faster — read the

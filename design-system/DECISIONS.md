@@ -1026,7 +1026,7 @@ Nine tokens legitimately reach no stylesheet — breakpoints, a package name, pr
 **Date:** 2026-09-04
 `d3-ui` and `design-system` now share one repository — **matdemers1/d3-design-system**, public — because the library's gates run from `design-system/scripts/`, so splitting them breaks `npm run verify` for anyone who clones either half. Bindery's `file:` link and `fs.allow` moved with them.
 
-Storybook is at **https://matdemers1.github.io/d3-design-system**, built by Actions with `npm run verify` as a required step before the deploy job. A broken token value or a raw hex stops the publish rather than shipping a Storybook that disagrees with the system it documents.
+Storybook is at **https://matdemers1.github.io/d3-design-system** (since 2026-11-01, when the repository moved to D3Cloud-io under GL-006: **https://d3cloud-io.github.io/d3-design-system**; GitHub Pages doesn't redirect), built by Actions with `npm run verify` as a required step before the deploy job. A broken token value or a raw hex stops the publish rather than shipping a Storybook that disagrees with the system it documents.
 
 **Names.** Bindery stays named — it is the app the system was migrated into and the notes are specific to it. The other four in-scope apps are **App A–E**, with a legend at the top of `AUDIT.md`, and the out-of-scope ones are described rather than named. The reason is one I raised too late: my first question about going public said "publishes the audit", which understated it — the audit names and critiques an unreleased commercial product.
 

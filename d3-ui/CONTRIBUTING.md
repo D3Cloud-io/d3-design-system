@@ -134,7 +134,7 @@ What works today:
 
 ```bash
 # from the tarball attached to the GitHub release
-npm i https://github.com/matdemers1/d3-design-system/releases/download/v0.1.0/d3cloud-ui-0.1.0.tgz
+npm i https://github.com/D3Cloud-io/d3-design-system/releases/download/v0.1.0/d3cloud-ui-0.1.0.tgz
 ```
 
 `npm pack` in `d3-ui/` produces that tarball; attach it to the release when you

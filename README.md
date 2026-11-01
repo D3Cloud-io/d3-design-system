@@ -2,7 +2,7 @@
 
 One visual language and one component library for the D3 Cloud apps.
 
-**Storybook:** https://matdemers1.github.io/d3-design-system
+**Storybook:** https://d3cloud-io.github.io/d3-design-system
 
 ## Why it exists
 
