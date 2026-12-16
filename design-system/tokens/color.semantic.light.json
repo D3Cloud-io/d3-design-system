@@ -6,7 +6,7 @@
       "$value": "{color.neutral.200}",
       "$description": "sidebar / inset ground",
       "$extensions": {
-        "d3.resolved": "#dbdee7"
+        "d3.resolved": "#dedede"
       }
     },
     "bg": {
@@ -14,7 +14,7 @@
       "$value": "{color.neutral.100}",
       "$description": "page ground",
       "$extensions": {
-        "d3.resolved": "#f0f2f7"
+        "d3.resolved": "#f2f2f2"
       }
     },
     "surface": {
@@ -22,7 +22,7 @@
       "$value": "{color.neutral.50}",
       "$description": "card, table, field fill",
       "$extensions": {
-        "d3.resolved": "#f9fafd"
+        "d3.resolved": "#fafafa"
       }
     },
     "surface-raised": {
@@ -46,7 +46,7 @@
       "$value": "{color.neutral.100}",
       "$description": "row and item hover",
       "$extensions": {
-        "d3.resolved": "#f0f2f7"
+        "d3.resolved": "#f2f2f2"
       }
     },
     "fill-quiet": {
@@ -54,7 +54,7 @@
       "$value": "{color.neutral.100}",
       "$description": "the quiet fill of a chip or track on a card \u2014 neutral badge, quiet count, tab and segmented track",
       "$extensions": {
-        "d3.resolved": "#f0f2f7"
+        "d3.resolved": "#f2f2f2"
       }
     },
     "border": {
@@ -62,7 +62,7 @@
       "$value": "{color.neutral.200}",
       "$description": "divider \u2014 decorative separation only",
       "$extensions": {
-        "d3.resolved": "#dbdee7"
+        "d3.resolved": "#dedede"
       }
     },
     "border-field": {
@@ -70,7 +70,7 @@
       "$value": "{color.neutral.450}",
       "$description": "form-control boundary \u2014 3:1, WCAG 1.4.11",
       "$extensions": {
-        "d3.resolved": "#868b9a"
+        "d3.resolved": "#8b8b8b"
       }
     },
     "border-float": {
@@ -78,7 +78,7 @@
       "$value": "{color.neutral.500}",
       "$description": "edge of a floating layer \u2014 3:1, the thing that replaces a shadow",
       "$extensions": {
-        "d3.resolved": "#747888"
+        "d3.resolved": "#797979"
       }
     },
     "fg": {
@@ -86,7 +86,7 @@
       "$value": "{color.neutral.950}",
       "$description": "body",
       "$extensions": {
-        "d3.resolved": "#101117"
+        "d3.resolved": "#121212"
       }
     },
     "fg-muted": {
@@ -94,7 +94,7 @@
       "$value": "{color.neutral.700}",
       "$description": "secondary",
       "$extensions": {
-        "d3.resolved": "#2c303b"
+        "d3.resolved": "#303030"
       }
     },
     "fg-faint": {
@@ -102,7 +102,7 @@
       "$value": "{color.neutral.600}",
       "$description": "tertiary, labels, metadata",
       "$extensions": {
-        "d3.resolved": "#515563"
+        "d3.resolved": "#555555"
       }
     },
     "accent": {

@@ -213,7 +213,7 @@ test.describe('theme', () => {
     await expect(page.getByRole('radio', { name: 'Dark' })).toHaveAttribute('aria-checked', 'true')
     // And the dark tokens are what an explicit dark gets, on a light OS.
     const bg = await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--color-bg').trim())
-    expect(bg).toBe('#101117')
+    expect(bg).toBe('#121212')
   })
 
   test('system follows the OS while the page is open', async ({ page }) => {

@@ -4,6 +4,16 @@ Semver. The public surface is what `d3-ui/src/index.ts` exports plus the token
 names; CSS class names (`.d3-btn`, `.d3-seg`) are an implementation detail and
 apps must not select on them.
 
+## v1.8.0 — 2026-12-16 · true-grey neutrals (D-091)
+
+### Changed (every app)
+
+- **The `neutral` ramp is true grey.** It keeps the same OKLCH lightness at every step and drops the
+  chroma to 0 (was hue 272). For example, `bg` is #121212 / #f2f2f2 (was #101117 / #f0f2f7) and
+  `surface` is #1c1c1c / #fafafa. The light shadows' ink follows. No token is renamed and no alias
+  moves. Contrast changes by at most 0.12:1, and `fg-muted` gains slightly. Apps need no code
+  change, only the new version.
+
 ## v1.7.0 — 2026-10-06 · phone-ready (D-088 – D-090)
 
 The pieces a phone-first console needs, found by Shipyard's design audit (SHP-AUD-001). v1.6 is
