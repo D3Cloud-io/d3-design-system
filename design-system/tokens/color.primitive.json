@@ -1,121 +1,122 @@
 {
-  "$description": "Primitive colour ramps. NEVER referenced from component code \u2014 components consume the semantic layer only.",
+  "$description": "Primitive colour ramps. NEVER referenced from component code — components consume the semantic layer only.",
   "color": {
     "neutral": {
       "50": {
         "$type": "color",
-        "$value": "#f9fafd",
+        "$value": "#fafafa",
         "$extensions": {
           "d3.oklch-l": 0.985,
-          "d3.oklch-h": 272
+          "d3.oklch-c": 0
         }
       },
       "100": {
         "$type": "color",
-        "$value": "#f0f2f7",
+        "$value": "#f2f2f2",
         "$extensions": {
           "d3.oklch-l": 0.96,
-          "d3.oklch-h": 272
+          "d3.oklch-c": 0
         }
       },
       "200": {
         "$type": "color",
-        "$value": "#dbdee7",
+        "$value": "#dedede",
         "$extensions": {
           "d3.oklch-l": 0.9,
-          "d3.oklch-h": 272
+          "d3.oklch-c": 0
         }
       },
       "300": {
         "$type": "color",
-        "$value": "#b9bdcb",
+        "$value": "#bebebe",
         "$extensions": {
           "d3.oklch-l": 0.8,
-          "d3.oklch-h": 272
+          "d3.oklch-c": 0
         }
       },
       "400": {
         "$type": "color",
-        "$value": "#999ead",
+        "$value": "#9e9e9e",
         "$extensions": {
           "d3.oklch-l": 0.7,
-          "d3.oklch-h": 272
+          "d3.oklch-c": 0
         }
       },
       "450": {
         "$type": "color",
-        "$value": "#868b9a",
+        "$value": "#8b8b8b",
         "$description": "Between 400 and 500 on the same ramp (L and C interpolated). Added in 1.5 (D-085) for the light field edge: the lightest neutral that still clears 3:1 against the bg fill of a filled field.",
         "$extensions": {
           "d3.oklch-l": 0.6375,
-          "d3.oklch-h": 272
+          "d3.oklch-c": 0
         }
       },
       "500": {
         "$type": "color",
-        "$value": "#747888",
+        "$value": "#797979",
         "$extensions": {
           "d3.oklch-l": 0.575,
-          "d3.oklch-h": 272
+          "d3.oklch-c": 0
         }
       },
       "600": {
         "$type": "color",
-        "$value": "#515563",
+        "$value": "#555555",
         "$extensions": {
           "d3.oklch-l": 0.45,
-          "d3.oklch-h": 272
+          "d3.oklch-c": 0
         }
       },
       "700": {
         "$type": "color",
-        "$value": "#2c303b",
+        "$value": "#303030",
         "$extensions": {
           "d3.oklch-l": 0.31,
-          "d3.oklch-h": 272
+          "d3.oklch-c": 0
         }
       },
       "800": {
         "$type": "color",
-        "$value": "#242731",
+        "$value": "#282828",
         "$extensions": {
           "d3.oklch-l": 0.275,
-          "d3.oklch-h": 272
+          "d3.oklch-c": 0
         }
       },
       "850": {
         "$type": "color",
-        "$value": "#1e212a",
+        "$value": "#212121",
         "$description": "Between 800 and 900 on the same ramp (L and C interpolated). Added in 1.5 (D-085) for the dark card on the recessed sheet.",
         "$extensions": {
           "d3.oklch-l": 0.249,
-          "d3.oklch-h": 272
+          "d3.oklch-c": 0
         }
       },
       "900": {
         "$type": "color",
-        "$value": "#191b23",
+        "$value": "#1c1c1c",
         "$extensions": {
           "d3.oklch-l": 0.225,
-          "d3.oklch-h": 272
+          "d3.oklch-c": 0
         }
       },
       "950": {
         "$type": "color",
-        "$value": "#101117",
+        "$value": "#121212",
         "$extensions": {
           "d3.oklch-l": 0.18,
-          "d3.oklch-h": 272
+          "d3.oklch-c": 0
         }
       },
       "975": {
         "$type": "color",
-        "$value": "#080a0d",
+        "$value": "#0a0a0a",
         "$extensions": {
           "d3.oklch-l": 0.143,
-          "d3.oklch-h": 272
+          "d3.oklch-c": 0
         }
-      }
+      },
+      "$description": "True neutral grey: OKLCH chroma 0 at the lightness steps D-014 set (D-091). No hue, so no blue cast in either theme."
     },
     "violet": {
       "50": {

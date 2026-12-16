@@ -10,20 +10,20 @@
    use the --color-* semantic names; a lint rule bans --p-* outside this file. */
 
 :root {
-  --p-neutral-50: #f9fafd;
-  --p-neutral-100: #f0f2f7;
-  --p-neutral-200: #dbdee7;
-  --p-neutral-300: #b9bdcb;
-  --p-neutral-400: #999ead;
-  --p-neutral-450: #868b9a;
-  --p-neutral-500: #747888;
-  --p-neutral-600: #515563;
-  --p-neutral-700: #2c303b;
-  --p-neutral-800: #242731;
-  --p-neutral-850: #1e212a;
-  --p-neutral-900: #191b23;
-  --p-neutral-950: #101117;
-  --p-neutral-975: #080a0d;
+  --p-neutral-50: #fafafa;
+  --p-neutral-100: #f2f2f2;
+  --p-neutral-200: #dedede;
+  --p-neutral-300: #bebebe;
+  --p-neutral-400: #9e9e9e;
+  --p-neutral-450: #8b8b8b;
+  --p-neutral-500: #797979;
+  --p-neutral-600: #555555;
+  --p-neutral-700: #303030;
+  --p-neutral-800: #282828;
+  --p-neutral-850: #212121;
+  --p-neutral-900: #1c1c1c;
+  --p-neutral-950: #121212;
+  --p-neutral-975: #0a0a0a;
   --p-violet-50: #f9f9ff;
   --p-violet-100: #f0f0ff;
   --p-violet-200: #dadaff;
@@ -107,23 +107,23 @@
    island, and custom properties inherit to it correctly. That also removes the
    need for anything to mutate documentElement at runtime (D-037). */
 :root, [data-theme="dark"] {
-  --color-bg-sunken: #080a0d;
-  --color-bg: #101117;
-  --color-surface: #191b23;
-  --color-surface-raised: #2c303b;
+  --color-bg-sunken: #0a0a0a;
+  --color-bg: #121212;
+  --color-surface: #1c1c1c;
+  --color-surface-raised: #303030;
   /* A card on the recessed sheet (D-085): between surface and surface-raised, so the
      1px border edge stays visible against it (1.22:1) and against the sheet (1.30:1). */
-  --color-surface-card: #1e212a;
-  --color-surface-hover: #242731;
+  --color-surface-card: #212121;
+  --color-surface-hover: #282828;
   /* The quiet fill of a chip or track on a card (D-085): one step below the card,
      1.17:1 against it, and 1.43:1 under a raised thumb or the accent-muted glide. */
-  --color-fill-quiet: #101117;
-  --color-border: #2c303b;
-  --color-border-field: #747888;
-  --color-border-float: #747888;
-  --color-fg: #f0f2f7;
-  --color-fg-muted: #b9bdcb;
-  --color-fg-faint: #999ead;
+  --color-fill-quiet: #121212;
+  --color-border: #303030;
+  --color-border-field: #797979;
+  --color-border-float: #797979;
+  --color-fg: #f2f2f2;
+  --color-fg-muted: #bebebe;
+  --color-fg-faint: #9e9e9e;
   --color-accent: #978cff;
   --color-accent-hover: #b8b4ff;
   --color-accent-contrast: #0a0225;
@@ -157,21 +157,21 @@
 }
 
 [data-theme="light"] {
-  --color-bg-sunken: #dbdee7;
-  --color-bg: #f0f2f7;
-  --color-surface: #f9fafd;
+  --color-bg-sunken: #dedede;
+  --color-bg: #f2f2f2;
+  --color-surface: #fafafa;
   --color-surface-raised: #ffffff;
   --color-surface-card: #ffffff;
-  --color-surface-hover: #f0f2f7;
-  --color-fill-quiet: #f0f2f7;
-  --color-border: #dbdee7;
+  --color-surface-hover: #f2f2f2;
+  --color-fill-quiet: #f2f2f2;
+  --color-border: #dedede;
   /* Retuned in 1.5 (D-085): just clear of 3:1 against the bg fill of a filled field
-     (3.04:1) and the card (3.40:1); #747888 was 3.92 / 4.39:1 and read as a heavy ring. */
-  --color-border-field: #868b9a;
-  --color-border-float: #747888;
-  --color-fg: #101117;
-  --color-fg-muted: #2c303b;
-  --color-fg-faint: #515563;
+     (3.04:1) and the card (3.40:1); #797979 was 3.92 / 4.39:1 and read as a heavy ring. */
+  --color-border-field: #8b8b8b;
+  --color-border-float: #797979;
+  --color-fg: #121212;
+  --color-fg-muted: #303030;
+  --color-fg-faint: #555555;
   --color-accent: #5432be;
   --color-accent-hover: #320084;
   --color-accent-contrast: #ffffff;
@@ -205,19 +205,19 @@
 /* Follow the OS only when no explicit theme has been set anywhere. */
 @media (prefers-color-scheme: light) {
   :root:not([data-theme]) {
-    --color-bg-sunken: #dbdee7;
-    --color-bg: #f0f2f7;
-    --color-surface: #f9fafd;
+    --color-bg-sunken: #dedede;
+    --color-bg: #f2f2f2;
+    --color-surface: #fafafa;
     --color-surface-raised: #ffffff;
     --color-surface-card: #ffffff;
-    --color-surface-hover: #f0f2f7;
-    --color-fill-quiet: #f0f2f7;
-    --color-border: #dbdee7;
-    --color-border-field: #868b9a;
-    --color-border-float: #747888;
-    --color-fg: #101117;
-    --color-fg-muted: #2c303b;
-    --color-fg-faint: #515563;
+    --color-surface-hover: #f2f2f2;
+    --color-fill-quiet: #f2f2f2;
+    --color-border: #dedede;
+    --color-border-field: #8b8b8b;
+    --color-border-float: #797979;
+    --color-fg: #121212;
+    --color-fg-muted: #303030;
+    --color-fg-faint: #555555;
     --color-accent: #5432be;
     --color-accent-hover: #320084;
     --color-accent-contrast: #ffffff;

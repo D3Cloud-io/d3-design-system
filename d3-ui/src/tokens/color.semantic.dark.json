@@ -6,7 +6,7 @@
       "$value": "{color.neutral.975}",
       "$description": "sidebar / inset ground",
       "$extensions": {
-        "d3.resolved": "#080a0d"
+        "d3.resolved": "#0a0a0a"
       }
     },
     "bg": {
@@ -14,7 +14,7 @@
       "$value": "{color.neutral.950}",
       "$description": "page ground",
       "$extensions": {
-        "d3.resolved": "#101117"
+        "d3.resolved": "#121212"
       }
     },
     "surface": {
@@ -22,7 +22,7 @@
       "$value": "{color.neutral.900}",
       "$description": "card, table, field fill",
       "$extensions": {
-        "d3.resolved": "#191b23"
+        "d3.resolved": "#1c1c1c"
       }
     },
     "surface-raised": {
@@ -30,7 +30,7 @@
       "$value": "{color.neutral.700}",
       "$description": "modal, menu, chip \u2014 one tonal step nearer",
       "$extensions": {
-        "d3.resolved": "#2c303b"
+        "d3.resolved": "#303030"
       }
     },
     "surface-card": {
@@ -38,7 +38,7 @@
       "$value": "{color.neutral.850}",
       "$description": "a card on the recessed sheet (AppShell navTone=recessed) \u2014 with a 1px border edge",
       "$extensions": {
-        "d3.resolved": "#1e212a"
+        "d3.resolved": "#212121"
       }
     },
     "surface-hover": {
@@ -46,7 +46,7 @@
       "$value": "{color.neutral.800}",
       "$description": "row and item hover",
       "$extensions": {
-        "d3.resolved": "#242731"
+        "d3.resolved": "#282828"
       }
     },
     "fill-quiet": {
@@ -54,7 +54,7 @@
       "$value": "{color.neutral.950}",
       "$description": "the quiet fill of a chip or track on a card \u2014 neutral badge, quiet count, tab and segmented track",
       "$extensions": {
-        "d3.resolved": "#101117"
+        "d3.resolved": "#121212"
       }
     },
     "border": {
@@ -62,7 +62,7 @@
       "$value": "{color.neutral.700}",
       "$description": "divider \u2014 decorative separation only",
       "$extensions": {
-        "d3.resolved": "#2c303b"
+        "d3.resolved": "#303030"
       }
     },
     "border-field": {
@@ -70,7 +70,7 @@
       "$value": "{color.neutral.500}",
       "$description": "form-control boundary \u2014 3:1, WCAG 1.4.11",
       "$extensions": {
-        "d3.resolved": "#747888"
+        "d3.resolved": "#797979"
       }
     },
     "border-float": {
@@ -78,7 +78,7 @@
       "$value": "{color.neutral.500}",
       "$description": "edge of a floating layer \u2014 3:1, the thing that replaces a shadow",
       "$extensions": {
-        "d3.resolved": "#747888"
+        "d3.resolved": "#797979"
       }
     },
     "fg": {
@@ -86,7 +86,7 @@
       "$value": "{color.neutral.100}",
       "$description": "body",
       "$extensions": {
-        "d3.resolved": "#f0f2f7"
+        "d3.resolved": "#f2f2f2"
       }
     },
     "fg-muted": {
@@ -94,7 +94,7 @@
       "$value": "{color.neutral.300}",
       "$description": "secondary",
       "$extensions": {
-        "d3.resolved": "#b9bdcb"
+        "d3.resolved": "#bebebe"
       }
     },
     "fg-faint": {
@@ -102,7 +102,7 @@
       "$value": "{color.neutral.400}",
       "$description": "tertiary, labels, metadata",
       "$extensions": {
-        "d3.resolved": "#999ead"
+        "d3.resolved": "#9e9e9e"
       }
     },
     "accent": {

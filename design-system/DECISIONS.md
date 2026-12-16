@@ -1779,3 +1779,17 @@ D-009's reason — "we own none of the focus-management or ARIA plumbing" — st
 **Rules out.** Drag-to-dismiss — the grabber is a shape that says "sheet", nothing more. A close button on the desktop dialog, which has Escape and a scrim.
 
 **Proven.** Unit: the body wraps description and children, `aria-describedby` still resolves, the close control closes and takes `closeLabel`, destructive focus unchanged. Browser (`sheet.spec.ts`) at 390x844 in both themes: the panel's bottom is the viewport's, full width, top corners rounded and bottom square, grabber drawn, close visible; scrolling the body to its end leaves the footer's rect unchanged and inside the viewport; axe clean. At 1000px the panel is centred and the close button hidden, and initial focus is still the first control. The Alert story at 390px has no horizontal overflow and its second action wraps. Verified separately at 599 and 600px, with short content (no scroll, no tab stop) and on the exit animation.
+
+---
+
+### D-091 · v1.8 · Neutrals are true grey: same lightness, no hue
+**Date:** 2026-12-16
+**Prompted by:** the owner. Every product's chrome read as blue-grey (`bg` #101117 dark, #f0f2f7 light), and the owner prefers neutral grey in both themes. Parsec had already gone true grey on its own. Found again in Citadel's design review (CIT, Figma board, L-1).
+
+**Chosen.** The `neutral` ramp keeps D-014's OKLCH lightness steps exactly and drops its chroma to 0, so every step is a pure grey: 50 #fafafa · 100 #f2f2f2 · 200 #dedede · 300 #bebebe · 400 #9e9e9e · 450 #8b8b8b · 500 #797979 · 600 #555555 · 700 #303030 · 800 #282828 · 850 #212121 · 900 #1c1c1c · 950 #121212 · 975 #0a0a0a. The light shadows' ink follows, from rgba(16,17,23) to rgba(18,18,18). No semantic alias moves, so no component, story or app changes. Only the colours under them change.
+
+**Partly reverses D-015's** "cool blue-grey neutrals". The rest of Quiet stands: the violet accent, tonal elevation, radii and density.
+
+**Proven.** Because lightness is held, contrast barely moves. Every text and border token on every ground, in both themes, shifts by at most 0.12:1. The largest drop is dark `fg` on `surface`, 15.34 to 15.22. `fg-muted` gains slightly everywhere. `check:tokens`, `check:usage`, typecheck, 1,333 unit tests and the build all pass. The 24 pixel baselines still pass in the pinned Playwright image, because a two-level grey shift is inside their tolerance. They were left as they are. The Figma library's `neutral/*` primitives, its two shadow effect styles and its swatch labels were changed the same day.
+
+**Not changed: light `surface-raised` stays white.** Citadel's review read "raised and card are both white" as a library fault. It is not one. Elevation rises to white in light (D-018), and anything that sits on a card already uses `fill-quiet` there (D-085). The board was fixed to match. The Figma Badge component cannot express that context rule, so boards set the badge fill to `fill-quiet` when a badge sits on a card.
