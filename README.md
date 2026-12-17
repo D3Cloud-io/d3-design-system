@@ -4,6 +4,8 @@ One visual language and one component library for the D3 Cloud apps.
 
 **Storybook:** https://d3cloud-io.github.io/d3-design-system
 
+Coding agents: read [AGENTS.md](AGENTS.md).
+
 ## Why it exists
 
 An audit of five apps found **176 distinct colour values, 18 blues, 19 type
