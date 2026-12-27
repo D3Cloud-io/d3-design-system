@@ -76,6 +76,7 @@ Mirror CI, which runs on every pull request:
 ```
 design-system/
   AUDIT.md BRIEF.md DECISIONS.md MIGRATING.md   the record (DECISIONS.md is append-only)
+  PRINCIPLES.md                 what a screen should do for the person using it; guides v2 (D-092)
   tokens/*.json                 token sources
   tokens/build/*.css            stylesheets for those tokens, hand-maintained
   tokens/fonts/                 self-hosted Inter + JetBrains Mono (OFL licence texts travel with them)
@@ -101,6 +102,9 @@ Never hand-edit: `d3-ui/dist/`, `d3-ui/storybook-static/`, `playwright-report/`,
 
 ## Conventions
 
+- Before designing or changing a component, pattern or screen, read `design-system/PRINCIPLES.md` and answer its
+  questions. It guides version 2 (D-092). It does not override a v1 decision: where they disagree, add a
+  `DECISIONS.md` entry first.
 - Code style, as observed: 2-space indent, single quotes, no semicolons, `forwardRef` components,
   class names via `cn()`, BEM-ish `d3-<abbr>` classes (`.d3-btn`, `.d3-bdg--danger`).
 - CSS uses only semantic tokens. No raw hex, no Tailwind palette classes, no off-scale values, no

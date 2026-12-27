@@ -18,7 +18,7 @@ So the rules here are gates, not guidance.
 ## Layout
 
 ```
-design-system/     the record — the audit, the brief, 90 decisions, tokens, explorations
+design-system/     the record — the audit, the brief, the principles, 92 decisions, tokens, explorations
 d3-ui/             the library — @d3cloud/ui, 50 components, 1,333 tests (v1.8.0)
 ```
 
@@ -29,6 +29,7 @@ They share a repository because the library's checks run from
 |---|---|
 | [`design-system/AUDIT.md`](design-system/AUDIT.md) | What was actually there, counted. Apps other than Bindery appear as App A–E; the legend is at the top |
 | [`design-system/BRIEF.md`](design-system/BRIEF.md) | What the system is for, in the owner's words |
+| [`design-system/PRINCIPLES.md`](design-system/PRINCIPLES.md) | What a screen should do for the person using it. Guides version 2 |
 | [`design-system/DECISIONS.md`](design-system/DECISIONS.md) | Every decision, dated, with what it rules out |
 | [`design-system/MIGRATING.md`](design-system/MIGRATING.md) | Moving an app onto the library |
 | [`d3-ui/CONTRIBUTING.md`](d3-ui/CONTRIBUTING.md) | The gates, versioning, deprecation, health check |

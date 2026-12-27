@@ -1793,3 +1793,21 @@ D-009's reason — "we own none of the focus-management or ARIA plumbing" — st
 **Proven.** Because lightness is held, contrast barely moves. Every text and border token on every ground, in both themes, shifts by at most 0.12:1. The largest drop is dark `fg` on `surface`, 15.34 to 15.22. `fg-muted` gains slightly everywhere. `check:tokens`, `check:usage`, typecheck, 1,333 unit tests and the build all pass. The 24 pixel baselines still pass in the pinned Playwright image, because a two-level grey shift is inside their tolerance. They were left as they are. The Figma library's `neutral/*` primitives, its two shadow effect styles and its swatch labels were changed the same day.
 
 **Not changed: light `surface-raised` stays white.** Citadel's review read "raised and card are both white" as a library fault. It is not one. Elevation rises to white in light (D-018), and anything that sits on a card already uses `fill-quiet` there (D-085). The board was fixed to match. The Figma Badge component cannot express that context rule, so boards set the badge fill to `fill-quiet` when a badge sits on a card.
+
+---
+
+### D-092 · v2 · Seven design principles guide version 2
+**Date:** 2026-12-27
+**Prompted by:** the owner. Parsec, built outside this system, is the app whose design they are proudest of, and they want version 2 of `@d3cloud/ui` to move toward what it taught.
+
+**Chosen.** [`PRINCIPLES.md`](PRINCIPLES.md) is the guiding page for version 2: what a screen should do for the person using it. New components, patterns and screens are checked against its questions.
+
+**Why.** This log records values and mechanics well: colour, type, motion, geometry. Nothing in it says what a screen is for, so an app could pass every gate and still open on a table of its own data.
+
+**Changes nothing in v1.** No token, component, default or gate moves. Where a v1 decision disagrees with a principle, it stands until a new entry amends it.
+
+**Left open for version 2,** each needing its own entry:
+- **Default theme.** Principle 6 says dark by default. D-011 made dark primary, but with no `data-theme` the library follows the system setting, so a light system gets light. Changing that is a changed default, so a major version.
+- **Motion.** D-024 chose expressive motion for modals and first list loads. Principle 6 asks that nothing move without a reason. Whether those entrances stay is undecided.
+- **Loading.** Principle 6 asks pages to hold still. `Skeleton` is a shape each app draws and maintains by hand; Parsec holds a page's last measured shape until its answers arrive. Whether the library takes that on is undecided.
+- **Look.** The accent (violet here, teal in Parsec) and the typeface (Inter here, IBM Plex Sans in Parsec) are not settled by the principles.
